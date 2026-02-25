@@ -1,0 +1,9 @@
+2026-02-25 18:26:39 | DEBUG   | мониторинг страницы: https://curtistea.com/catalog/s-vitaminami/relax
+2026-02-25 18:26:39 | INFO    | страница открыта в браузере: https://curtistea.com/catalog/s-vitaminami/relax
+2026-02-25 18:26:39 | DEBUG   | HTTP-запрос...
+2026-02-25 18:26:39 | DEBUG   | Starting new HTTPS connection (1): curtistea.com:443
+2026-02-25 18:26:40 | DEBUG   | https://curtistea.com:443 "GET /catalog/s-vitaminami/relax HTTP/1.1" 200 None
+2026-02-25 18:26:40 | INFO    | ответ получен, код ответа: 200
+2026-02-25 18:26:40 | INFO    | кнопка купить есть, можно покупать
+2026-02-25 18:26:40 | DEBUG   | конец :/
+2026-02-25 18:26:40 | INFO    | лог сохранён в: monitor_20260225_2316.log
